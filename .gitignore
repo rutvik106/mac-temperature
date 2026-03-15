@@ -1,0 +1,14 @@
+# Compiled binaries
+MacTemp
+smc_probe
+test_hid
+
+# DMG staging
+dmg_staging/
+
+# macOS
+.DS_Store
+
+# Xcode / Swift
+*.o
+*.d
